@@ -2,18 +2,33 @@
    Matcha Cuisine — Website Styles
    ======================================== */
 
+
 :root {
-    --matcha-dark: #344b35;
-    --matcha-green: #78966b;
-    --matcha-light: #e8f0df;
-    --cream: #fffdf5;
-    --white: #ffffff;
-    --text: #354436;
-    --text-muted: #6c796b;
-    --border: #dce5d4;
+    /* Core brand colours */
+    --matcha-dark: #243D2D;
+    --matcha-green: #789568;
+    --matcha-light: #DCE7D2;
+    --cream: #FAF7EF;
+    --white: #FFFFFF;
+    --text: #344536;
+    --text-muted: #6D7868;
+    --border: #DCE3D3;
 
+    /* Luxury accents */
+    --gold: #C6A45A;
+    --gold-light: #E6D5A8;
+    --forest: #304832;
+
+    /* Soft, cloudy backgrounds */
+    --cloud: #FFFDF8;
+    --sage-mist: #EDF2E7;
+    --sage-deep: #C8D9BA;
+
+    /* Typography */
     --font-main: Arial, Helvetica, sans-serif;
+    --font-heading: Georgia, "Times New Roman", serif;
 
+    /* Layout */
     --radius-small: 8px;
     --radius-medium: 16px;
     --radius-large: 24px;
