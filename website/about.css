@@ -144,6 +144,7 @@
     border-radius: 50%;
     background: rgba(169, 190, 155, 0.08);
     filter: blur(30px);
+        opacity: 0.8;
 }
 
 .about-hero-content {
