@@ -142,150 +142,169 @@ footer p {
     }
 }
 
-
 /* Matcha Cuisine welcome section */
+
+/* Matcha Cuisine homepage hero */
+
 .welcome-section {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 65vh;
-  padding: 5rem 1.5rem;
-  text-align: center;
-  background: linear-gradient(
-    135deg,
-    #f7f8ed 0%,
-    #e6efd9 55%,
-    #d3e2c4 100%
-  );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 68vh;
+    padding: 4.5rem 1.5rem;
+    text-align: center;
+    background:
+        radial-gradient(
+            ellipse at 50% 15%,
+            rgba(255, 255, 255, 0.95) 0%,
+            rgba(255, 255, 255, 0) 55%
+        ),
+        linear-gradient(
+            135deg,
+            #f7f8ed 0%,
+            #e6efd9 55%,
+            #d3e2c4 100%
+        );
 }
 
 .welcome-content {
-  width: 100%;
-  max-width: 760px;
-  margin: 0 auto;
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.welcome-logo-art {
+    display: block;
+    width: clamp(120px, 18vw, 180px);
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: contain;
+    margin: 0 auto 1.5rem;
+    filter: drop-shadow(0 8px 14px rgba(52, 75, 53, 0.12));
 }
 
 .welcome-eyebrow {
-  margin-bottom: 1rem;
-  color: #58734a;
-  font-weight: 700;
-  letter-spacing: 0.08em;
+    margin: 0 0 1rem;
+    color: #58734a;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
 }
 
 .welcome-content h1 {
-  margin-bottom: 1.25rem;
-  color: #30452b;
-  font-size: clamp(2.25rem, 6vw, 4rem);
-  line-height: 1.15;
+    max-width: 700px;
+    margin: 0 auto 1.25rem;
+    color: #30452b;
+    font-size: clamp(2.25rem, 6vw, 4rem);
+    line-height: 1.15;
+    text-wrap: balance;
 }
 
 .welcome-description {
-  max-width: 600px;
-  margin: 0 auto 1.75rem;
-  color: #52604b;
-  font-size: 1.1rem;
-  line-height: 1.8;
+    max-width: 600px;
+    margin: 0 auto 1.75rem;
+    color: #52604b;
+    font-size: 1.1rem;
+    line-height: 1.8;
 }
 
 .welcome-actions {
-  display: flex;
-  justify-content: center;
-  gap: 1rem;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
 }
 
 .button {
-  display: inline-block;
-  padding: 0.85rem 1.5rem;
-  border: 1px solid transparent;
-  border-radius: 999px;
-  font-weight: 700;
-  text-decoration: none;
-  transition: background-color 0.2s ease,
-    transform 0.2s ease;
+    display: inline-block;
+    padding: 0.85rem 1.5rem;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    font-weight: 700;
+    text-decoration: none;
+    transition:
+        background-color 0.2s ease,
+        transform 0.2s ease;
 }
 
 .button-primary {
-  background-color: #58734a;
-  color: #ffffff;
+    background-color: #58734a;
+    color: #ffffff;
 }
 
 .button-primary:hover {
-  background-color: #405b35;
-  transform: translateY(-2px);
+    background-color: #405b35;
+    color: #ffffff;
+    transform: translateY(-2px);
 }
 
 .welcome-note {
-  margin-top: 1.5rem;
-  color: #64745a;
-  font-size: 0.9rem;
+    margin-top: 1.5rem;
+    color: #64745a;
+    font-size: 0.9rem;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .button {
-    transition: none;
-  }
-}
-
-
-/* Mobile-friendly homepage improvements */
 @media (max-width: 600px) {
-  main {
-    width: calc(100% - 24px);
-    padding-block: 20px;
-  }
+    .welcome-section {
+        min-height: auto;
+        padding: 3.5rem 1rem;
+    }
 
-  .welcome-section {
-    min-height: auto;
-    padding: 3.5rem 1rem;
-    margin-inline: 0;
-  }
+    .welcome-content {
+        min-width: 0;
+    }
 
-  .welcome-content {
-    min-width: 0;
-  }
+    .welcome-logo-art {
+        width: 130px;
+        margin-bottom: 1.25rem;
+    }
 
-  .welcome-content h1 {
-    font-size: clamp(2rem, 9vw, 2.75rem);
-    overflow-wrap: break-word;
-  }
+    .welcome-content h1 {
+        font-size: clamp(2rem, 9vw, 2.75rem);
+        overflow-wrap: break-word;
+    }
 
-  .welcome-description {
-    font-size: 1rem;
-    line-height: 1.7;
-  }
+    .welcome-description {
+        font-size: 1rem;
+        line-height: 1.7;
+    }
 
-  .welcome-actions {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 12px;
-  }
+    .welcome-actions {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
 
-  .welcome-actions .button {
-    width: 100%;
-    min-height: 48px;
-    padding: 12px 16px;
-    text-align: center;
-  }
+    .welcome-actions .button {
+        width: 100%;
+        min-height: 48px;
+        padding: 12px 16px;
+        text-align: center;
+    }
 
-  .welcome-note {
-    font-size: 0.85rem;
-  }
-
-  footer {
-    padding: 20px 16px;
-  }
+    .welcome-note {
+        font-size: 0.85rem;
+    }
 }
 
 @media (max-width: 360px) {
-  .welcome-section {
-    padding: 2.5rem 0.75rem;
-  }
+    .welcome-section {
+        padding: 2.5rem 0.75rem;
+    }
 
-  .welcome-content h1 {
-    font-size: 1.9rem;
-  }
+    .welcome-logo-art {
+        width: 110px;
+    }
+
+    .welcome-content h1 {
+        font-size: 1.9rem;
+    }
 }
 
+@media (prefers-reduced-motion: reduce) {
+    .button {
+        transition: none;
+    }
+}
 
 /* Shared Matcha Cuisine navigation */
 
