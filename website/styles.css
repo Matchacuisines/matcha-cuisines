@@ -77,35 +77,6 @@ button {
     outline-offset: 3px;
 }
 
-/* Header and navigation */
-
-header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 24px;
-    padding: 20px 5%;
-    background-color: var(--white);
-    border-bottom: 1px solid var(--border);
-}
-
-header > a {
-    color: var(--matcha-dark);
-    font-size: 1.35rem;
-    font-weight: 700;
-}
-
-nav {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 20px;
-}
-
-nav a {
-    font-weight: 600;
-}
-
 /* Main content */
 
 main {
