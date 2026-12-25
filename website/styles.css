@@ -612,3 +612,88 @@ footer p {
         transform: none;
     }
 }
+
+
+/* Matcha's Most Wanted horizontal carousel */
+
+.most-wanted-carousel {
+    display: grid;
+    grid-template-columns: 42px minmax(0, 1fr) 42px;
+    align-items: center;
+    gap: 12px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.most-wanted-track {
+    display: flex;
+    gap: 16px;
+    min-width: 0;
+    overflow-x: auto;
+    padding: 8px 3px 18px;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+}
+
+.most-wanted-track::-webkit-scrollbar {
+    display: none;
+}
+
+.most-wanted-track .most-wanted-card {
+    flex: 0 0 calc((100% - 32px) / 3);
+    min-width: 0;
+    scroll-snap-align: start;
+}
+
+.most-wanted-arrow {
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    border: 1px solid #dce5d4;
+    border-radius: 50%;
+    background: #ffffff;
+    color: #405b35;
+    font-size: 2rem;
+    line-height: 1;
+    cursor: pointer;
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease;
+}
+
+.most-wanted-arrow:hover {
+    background: #58734a;
+    color: #ffffff;
+}
+
+.most-wanted-arrow:focus-visible {
+    outline: 3px solid #78966b;
+    outline-offset: 3px;
+}
+
+@media (max-width: 700px) {
+    .most-wanted-carousel {
+        grid-template-columns: 32px minmax(0, 1fr) 32px;
+        gap: 6px;
+    }
+
+    .most-wanted-arrow {
+        width: 32px;
+        height: 32px;
+        font-size: 1.6rem;
+    }
+
+    .most-wanted-track .most-wanted-card {
+        flex: 0 0 82%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .most-wanted-track {
+        scroll-behavior: auto;
+    }
+}
