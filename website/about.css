@@ -643,3 +643,100 @@
         transform: none;
     }
 }
+
+/* Hero action buttons */
+
+.about-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.9rem;
+    margin-top: 1.8rem;
+}
+
+.about-hero-actions .button {
+    display: inline-flex;
+    min-height: 48px;
+    align-items: center;
+    justify-content: center;
+    padding: 0.85rem 1.4rem;
+    border: 1px solid var(--about-gold);
+    border-radius: 999px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    transition:
+        background-color 0.25s ease,
+        color 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.about-hero-actions .button-primary {
+    background: var(--about-gold);
+    color: var(--about-forest);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.about-hero-actions .button-primary:hover {
+    transform: translateY(-2px);
+    background: var(--about-gold-light);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.16);
+}
+
+.about-secondary-button {
+    display: inline-flex;
+    min-height: 48px;
+    align-items: center;
+    justify-content: center;
+    padding: 0.85rem 1.4rem;
+    border: 1px solid rgba(230, 213, 168, 0.65);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--about-cream);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    transition:
+        background-color 0.25s ease,
+        border-color 0.25s ease,
+        transform 0.25s ease;
+}
+
+.about-secondary-button:hover {
+    transform: translateY(-2px);
+    border-color: var(--about-gold-light);
+    background: rgba(255, 253, 248, 0.08);
+}
+
+.about-hero-actions a:focus-visible {
+    outline: 2px solid var(--about-gold-light);
+    outline-offset: 4px;
+}
+
+@media (max-width: 480px) {
+    .about-hero-actions {
+        align-items: stretch;
+        gap: 0.7rem;
+    }
+
+    .about-hero-actions .button,
+    .about-secondary-button {
+        min-height: 46px;
+        padding: 0.8rem 1rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .about-hero-actions .button,
+    .about-secondary-button {
+        transition: none;
+    }
+
+    .about-hero-actions .button:hover,
+    .about-secondary-button:hover {
+        transform: none;
+    }
+}
