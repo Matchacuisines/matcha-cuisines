@@ -744,6 +744,11 @@
     outline-offset: 4px;
 }
 
+.about-service:focus-within {
+    outline: 2px solid var(--about-gold);
+    outline-offset: 4px;
+}
+
 @media (max-width: 480px) {
     .about-hero-actions {
         align-items: stretch;
