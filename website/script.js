@@ -1,23 +1,21 @@
-document.addEventListener("DOMContentLoaded", () => {
-  // Mobile navigation
-  const menuToggle = document.querySelector(".menu-toggle");
-  const navigation = document.querySelector(".site-nav");
 
-  if (menuToggle && navigation) {
-    menuToggle.addEventListener("click", () => {
-      const isExpanded =
-        menuToggle.getAttribute("aria-expanded") === "true";
+document.addEventListener("DOMContentLoaded", async () => {
+  // Load the shared navigation
+  try {
+    const response = await fetch("nav.html");
 
-      menuToggle.setAttribute("aria-expanded", String(!isExpanded));
-      navigation.classList.toggle("is-open", !isExpanded);
-    });
+    if (!response.ok) {
+      throw new Error("Could not load navigation");
+    }
 
-    navigation.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", () => {
-        navigation.classList.remove("is-open");
-        menuToggle.setAttribute("aria-expanded", "false");
-      });
-    });
+    const navHTML = await response.text();
+    const currentHeader = document.querySelector("header");
+
+    if (currentHeader) {
+      currentHeader.outerHTML = navHTML;
+    }
+  } catch (error) {
+    console.error("Navigation loading failed:", error);
   }
 
   // Automatically update the footer year
@@ -49,9 +47,7 @@ document.addEventListener("DOMContentLoaded", () => {
         block: "start",
       });
 
-      if (targetId.length > 1) {
-        history.replaceState(null, "", targetId);
-      }
+      history.replaceState(null, "", targetId);
     });
   });
 });
