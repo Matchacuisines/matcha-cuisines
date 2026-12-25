@@ -50,5 +50,37 @@ if (mountPoint) {
 
       history.replaceState(null, "", targetId);
     });
+    
+  // Matcha's Most Wanted carousel controls
+  const mostWantedTrack = document.querySelector("#most-wanted-track");
+  const mostWantedPrev = document.querySelector("#most-wanted-prev");
+  const mostWantedNext = document.querySelector("#most-wanted-next");
+
+  if (mostWantedTrack && mostWantedPrev && mostWantedNext) {
+    const scrollCarousel = (direction) => {
+      const firstCard = mostWantedTrack.querySelector(".most-wanted-card");
+
+      if (!firstCard) return;
+
+      const trackStyles = window.getComputedStyle(mostWantedTrack);
+      const gap = parseFloat(trackStyles.columnGap) || 0;
+      const distance = firstCard.getBoundingClientRect().width + gap;
+
+      mostWantedTrack.scrollBy({
+        left: direction * distance,
+        behavior: window.matchMedia(
+          "(prefers-reduced-motion: reduce)"
+        ).matches ? "auto" : "smooth",
+      });
+    };
+
+    mostWantedPrev.addEventListener("click", () => {
+      scrollCarousel(-1);
+    });
+
+    mostWantedNext.addEventListener("click", () => {
+      scrollCarousel(1);
+    });
+  }
   });
 });
