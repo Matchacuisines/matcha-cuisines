@@ -173,16 +173,6 @@ footer p {
     margin: 0 auto;
 }
 
-.welcome-logo-art {
-    display: block;
-    width: clamp(120px, 18vw, 180px);
-    height: auto;
-    aspect-ratio: 1;
-    object-fit: contain;
-    margin: 0 auto 1.5rem;
-    filter: drop-shadow(0 8px 14px rgba(52, 75, 53, 0.12));
-}
-
 .welcome-eyebrow {
     margin: 0 0 1rem;
     color: #58734a;
@@ -253,11 +243,6 @@ footer p {
         min-width: 0;
     }
 
-    .welcome-logo-art {
-        width: 130px;
-        margin-bottom: 1.25rem;
-    }
-
     .welcome-content h1 {
         font-size: clamp(2rem, 9vw, 2.75rem);
         overflow-wrap: break-word;
@@ -289,10 +274,6 @@ footer p {
 @media (max-width: 360px) {
     .welcome-section {
         padding: 2.5rem 0.75rem;
-    }
-
-    .welcome-logo-art {
-        width: 110px;
     }
 
     .welcome-content h1 {
