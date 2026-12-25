@@ -46,3 +46,20 @@ Test and coverage files
 .pytest_cache/
 .coverage
 htmlcov/
+
+Dependency caches
+
+.npm/
+.pnpm-store/
+.yarn/cache/
+
+Additional Python caches
+
+.mypy_cache/
+.ruff_cache/
+
+Additional build output
+
+out/
+.next/
+.nuxt/
