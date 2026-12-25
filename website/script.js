@@ -1,3 +1,4 @@
+
 document.addEventListener("DOMContentLoaded", async () => {
   // Load the shared navigation
   try {
@@ -8,13 +9,13 @@ document.addEventListener("DOMContentLoaded", async () => {
     }
 
     const navHTML = await response.text();
-const mountPoint =
-  document.querySelector("#site-header") ||
-  document.querySelector("header");
+    const mountPoint =
+      document.querySelector("#site-header") ||
+      document.querySelector("header");
 
-if (mountPoint) {
-  mountPoint.outerHTML = navHTML;
-}
+    if (mountPoint) {
+      mountPoint.outerHTML = navHTML;
+    }
   } catch (error) {
     console.error("Navigation loading failed:", error);
   }
@@ -50,7 +51,8 @@ if (mountPoint) {
 
       history.replaceState(null, "", targetId);
     });
-    
+  });
+
   // Matcha's Most Wanted carousel controls
   const mostWantedTrack = document.querySelector("#most-wanted-track");
   const mostWantedPrev = document.querySelector("#most-wanted-prev");
@@ -70,7 +72,9 @@ if (mountPoint) {
         left: direction * distance,
         behavior: window.matchMedia(
           "(prefers-reduced-motion: reduce)"
-        ).matches ? "auto" : "smooth",
+        ).matches
+          ? "auto"
+          : "smooth",
       });
     };
 
@@ -82,5 +86,4 @@ if (mountPoint) {
       scrollCarousel(1);
     });
   }
-  });
 });
