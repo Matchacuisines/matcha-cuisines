@@ -362,6 +362,21 @@ footer p {
     color: var(--matcha-green);
 }
 
+.site-nav-menu-button {
+    display: inline-block;
+    padding: 6px 16px !important;
+    border-radius: 999px;
+    background-color: #58734a;
+    color: #ffffff !important;
+    font-weight: 700 !important;
+    transition: background-color 0.2s ease;
+}
+
+.site-nav-menu-button:hover {
+    background-color: #405b35;
+    color: #ffffff !important;
+}
+
 .site-brand:focus-visible,
 .site-nav a:focus-visible {
     outline: 3px solid var(--matcha-green);
