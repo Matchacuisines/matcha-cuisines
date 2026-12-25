@@ -1,4 +1,3 @@
-
 document.addEventListener("DOMContentLoaded", () => {
   // Mobile navigation
   const menuToggle = document.querySelector(".menu-toggle");
