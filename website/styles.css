@@ -47,13 +47,26 @@ html {
     scroll-padding-top: 24px;
 }
 
+
 body {
     margin: 0;
-    background-color: var(--cream);
+    background:
+        radial-gradient(
+            ellipse at 8% 5%,
+            rgba(220, 231, 210, 0.30),
+            transparent 35%
+        ),
+        radial-gradient(
+            ellipse at 92% 30%,
+            rgba(230, 213, 168, 0.12),
+            transparent 32%
+        ),
+        var(--cream);
     color: var(--text);
     font-family: var(--font-main);
     font-size: 16px;
-    line-height: 1.6;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
 }
 
 img {
@@ -108,7 +121,10 @@ h1,
 h2,
 h3 {
     color: var(--matcha-dark);
+    font-family: var(--font-heading);
+    font-weight: 600;
     line-height: 1.25;
+    text-wrap: balance;
 }
 
 h1 {
