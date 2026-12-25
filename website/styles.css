@@ -409,3 +409,206 @@ footer p {
         font-size: 0.85rem;
     }
 }
+
+
+/* ========================================
+   Matcha's Most Wanted — Weekly Favourites
+   ======================================== */
+
+.most-wanted-section {
+    padding: 3.5rem 2rem;
+    border: 1px solid #e1e9d8;
+    border-radius: 28px;
+    background:
+        radial-gradient(
+            circle at top right,
+            rgba(207, 224, 188, 0.35),
+            transparent 38%
+        ),
+        linear-gradient(145deg, #fffdf7, #f1f5e9);
+    text-align: center;
+}
+
+.most-wanted-heading {
+    max-width: 650px;
+    margin: 0 auto 2.5rem;
+}
+
+.most-wanted-eyebrow {
+    margin: 0 0 0.6rem;
+    color: #71865b;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+}
+
+.most-wanted-heading h2 {
+    margin: 0 0 0.8rem;
+    color: #344b35;
+    font-size: clamp(1.8rem, 4vw, 2.7rem);
+    line-height: 1.2;
+}
+
+.most-wanted-heading > p:last-child {
+    max-width: 520px;
+    margin: 0 auto;
+    color: #697663;
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+.most-wanted-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.most-wanted-card {
+    position: relative;
+    min-width: 0;
+    padding: 1.5rem 1.1rem;
+    overflow-wrap: anywhere;
+    border: 1px solid #e1e8d9;
+    border-radius: 22px;
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 8px 24px rgba(52, 75, 53, 0.06);
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.most-wanted-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(52, 75, 53, 0.11);
+}
+
+.most-wanted-label {
+    display: inline-block;
+    max-width: 100%;
+    padding: 0.4rem 0.7rem;
+    border-radius: 999px;
+    background: #edf3e5;
+    color: #526b43;
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+}
+
+.most-wanted-icon {
+    display: grid;
+    place-items: center;
+    width: 100px;
+    height: 100px;
+    margin: 1.4rem auto;
+    border: 1px solid #e6ecd9;
+    border-radius: 50%;
+    background: linear-gradient(145deg, #f7f8ed, #e4edd8);
+    font-size: 3rem;
+}
+
+.most-wanted-card h3 {
+    margin: 0 0 0.5rem;
+    color: #344b35;
+    font-size: 1.1rem;
+}
+
+.most-wanted-card p {
+    margin: 0;
+    color: #697663;
+    font-size: 0.9rem;
+    line-height: 1.7;
+}
+
+.most-wanted-actions {
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+.most-wanted-actions .button {
+    min-height: 48px;
+    padding: 0.85rem 1.6rem;
+}
+
+.most-wanted-note {
+    margin: 1.2rem 0 0;
+    color: #7a866f;
+    font-size: 0.82rem;
+}
+
+/* Tablet layout */
+
+@media (max-width: 760px) {
+    .most-wanted-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1rem;
+    }
+
+    .most-wanted-card:first-child {
+        grid-column: 1 / -1;
+    }
+
+    .most-wanted-card:first-child .most-wanted-icon {
+        width: 112px;
+        height: 112px;
+        font-size: 3.3rem;
+    }
+}
+
+/* Mobile layout */
+
+@media (max-width: 480px) {
+    .most-wanted-section {
+        padding: 2.25rem 1rem;
+        border-radius: 22px;
+    }
+
+    .most-wanted-heading {
+        margin-bottom: 1.75rem;
+    }
+
+    .most-wanted-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1rem;
+    }
+
+    .most-wanted-card:first-child {
+        grid-column: auto;
+    }
+
+    .most-wanted-card {
+        padding: 1.35rem 1rem;
+    }
+
+    .most-wanted-icon {
+        width: 84px;
+        height: 84px;
+        margin: 1rem auto;
+        font-size: 2.5rem;
+    }
+
+    .most-wanted-card:first-child .most-wanted-icon {
+        width: 96px;
+        height: 96px;
+        font-size: 2.8rem;
+    }
+
+    .most-wanted-actions .button {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+    .most-wanted-card {
+        transition: none;
+    }
+
+    .most-wanted-card:hover {
+        transform: none;
+    }
+}
