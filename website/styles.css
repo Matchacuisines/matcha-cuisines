@@ -523,3 +523,70 @@ footer p {
         font-size: 0.9rem;
     }
 }
+
+
+/* Brand on the left, navigation beneath the name */
+.site-header {
+    display: grid;
+    grid-template-columns: 64px minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    column-gap: 14px;
+    row-gap: 0;
+    align-items: center;
+    padding: 14px 5%;
+}
+
+.site-brand {
+    display: contents;
+}
+
+.site-brand-logo {
+    grid-column: 1;
+    grid-row: 1 / 3;
+    width: 64px;
+    height: 64px;
+}
+
+.site-brand-name {
+    grid-column: 2;
+    grid-row: 1;
+    align-self: end;
+    font-size: clamp(1.4rem, 3vw, 2rem);
+    line-height: 1.2;
+}
+
+.site-nav {
+    grid-column: 2;
+    grid-row: 2;
+    width: 100%;
+    justify-content: flex-start;
+    align-self: start;
+    margin-top: 7px;
+    gap: 6px 20px;
+}
+
+@media (max-width: 600px) {
+    .site-header {
+        grid-template-columns: 48px minmax(0, 1fr);
+        column-gap: 10px;
+        padding: 12px 14px;
+    }
+
+    .site-brand-logo {
+        width: 48px;
+        height: 48px;
+    }
+
+    .site-brand-name {
+        font-size: clamp(1.2rem, 5vw, 1.6rem);
+    }
+
+    .site-nav {
+        margin-top: 5px;
+        gap: 5px 12px;
+    }
+
+    .site-nav a {
+        font-size: 0.85rem;
+    }
+}
