@@ -1,0 +1,184 @@
+
+/* ========================================
+   Matcha Cuisine — Website Styles
+   ======================================== */
+
+:root {
+    --matcha-dark: #344b35;
+    --matcha-green: #78966b;
+    --matcha-light: #e8f0df;
+    --cream: #fffdf5;
+    --white: #ffffff;
+    --text: #354436;
+    --text-muted: #6c796b;
+    --border: #dce5d4;
+
+    --font-main: Arial, Helvetica, sans-serif;
+
+    --radius-small: 8px;
+    --radius-medium: 16px;
+    --radius-large: 24px;
+
+    --content-width: 1200px;
+}
+
+/* Reset */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 24px;
+}
+
+body {
+    margin: 0;
+    background-color: var(--cream);
+    color: var(--text);
+    font-family: var(--font-main);
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: var(--matcha-dark);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--matcha-green);
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+button {
+    cursor: pointer;
+}
+
+:focus-visible {
+    outline: 3px solid var(--matcha-green);
+    outline-offset: 3px;
+}
+
+/* Header and navigation */
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 20px 5%;
+    background-color: var(--white);
+    border-bottom: 1px solid var(--border);
+}
+
+header > a {
+    color: var(--matcha-dark);
+    font-size: 1.35rem;
+    font-weight: 700;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    font-weight: 600;
+}
+
+/* Main content */
+
+main {
+    width: min(100% - 40px, var(--content-width));
+    margin-inline: auto;
+    padding-block: 40px;
+}
+
+section {
+    margin-bottom: 48px;
+}
+
+h1,
+h2,
+h3 {
+    color: var(--matcha-dark);
+    line-height: 1.25;
+}
+
+h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+}
+
+h2 {
+    font-size: clamp(1.5rem, 3vw, 2.25rem);
+}
+
+p {
+    color: var(--text-muted);
+}
+
+/* Footer */
+
+footer {
+    padding: 24px 5%;
+    background-color: var(--matcha-light);
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+    color: var(--matcha-dark);
+}
+
+/* Responsive layout */
+
+@media (max-width: 600px) {
+    header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+        padding: 16px 20px;
+    }
+
+    nav {
+        gap: 12px 18px;
+    }
+
+    main {
+        width: calc(100% - 32px);
+        padding-block: 28px;
+    }
+
+    section {
+        margin-bottom: 32px;
+    }
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
