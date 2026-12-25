@@ -1,4 +1,3 @@
-
 document.addEventListener("DOMContentLoaded", async () => {
   // Load the shared navigation
   try {
@@ -9,11 +8,13 @@ document.addEventListener("DOMContentLoaded", async () => {
     }
 
     const navHTML = await response.text();
-    const currentHeader = document.querySelector("header");
+const mountPoint =
+  document.querySelector("#site-header") ||
+  document.querySelector("header");
 
-    if (currentHeader) {
-      currentHeader.outerHTML = navHTML;
-    }
+if (mountPoint) {
+  mountPoint.outerHTML = navHTML;
+}
   } catch (error) {
     console.error("Navigation loading failed:", error);
   }
