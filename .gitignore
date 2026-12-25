@@ -63,3 +63,17 @@ Additional build output
 out/
 .next/
 .nuxt/
+
+Local secret and credential files
+
+secrets/
+credentials/
+*.pem
+*.key
+*.p12
+*.pfx
+
+Local database backups
+
+.db-
+.sqlite-
