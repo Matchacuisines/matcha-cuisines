@@ -1,4 +1,3 @@
-
 /* ==========================================
    Matcha Cuisine — Cloud Palace About Page
    ========================================== */
@@ -303,7 +302,21 @@
 }
 
 .about-story .about-section-heading {
+    position: relative;
     margin-bottom: 0;
+}
+
+.about-story .about-section-heading::after {
+    display: block;
+    width: 76px;
+    height: 2px;
+    margin-top: 1.4rem;
+    background: linear-gradient(
+        90deg,
+        var(--about-gold),
+        var(--about-gold-light)
+    );
+    content: "";
 }
 
 .about-story-text:first-of-type {
