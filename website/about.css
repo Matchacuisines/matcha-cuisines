@@ -1,238 +1,424 @@
 
-/* Matcha Cuisine — About Page */
+/* ==========================================
+   Matcha Cuisine — Cloud Palace About Page
+   ========================================== */
+
+:root {
+    --about-forest: #183B2B;
+    --about-forest-soft: #244633;
+    --about-gold: #C6A45A;
+    --about-gold-light: #E6D5A8;
+    --about-cream: #F8F3E8;
+    --about-cloud: #FFFDF8;
+    --about-sage: #E3EBDD;
+    --about-sage-deep: #A9BE9B;
+    --about-text: #344536;
+    --about-muted: #6D7868;
+    --about-border: rgba(198, 164, 90, 0.38);
+}
 
 .about-page {
-    max-width: 1080px;
+    width: 100%;
+    max-width: 1320px;
     margin: 0 auto;
-    padding: 2rem 1.25rem 4rem;
-    color: var(--text);
-}
-
-/* Hero */
-
-.about-hero {
-    display: grid;
-    grid-template-columns: 1.25fr 0.75fr;
-    align-items: center;
-    gap: 2.5rem;
-    padding: clamp(2rem, 6vw, 4.5rem);
+    padding: 2rem clamp(1rem, 4vw, 3.5rem) 5rem;
+    color: var(--about-text);
     overflow: hidden;
-    border: 1px solid var(--border);
-    border-radius: var(--radius-large);
-    background:
-        radial-gradient(
-            ellipse at 85% 10%,
-            rgba(230, 213, 168, 0.20),
-            transparent 40%
-        ),
-        linear-gradient(135deg, var(--cloud), var(--sage-mist));
 }
 
-.about-hero-content {
-    min-width: 0;
+.about-page section {
+    position: relative;
+    margin-bottom: 3rem;
 }
+
+/* Shared decorative details */
 
 .about-eyebrow {
-    margin: 0 0 0.85rem;
-    color: var(--matcha-green);
-    font-size: 0.75rem;
-    font-weight: 750;
-    letter-spacing: 0.13em;
-    line-height: 1.7;
-}
-
-.about-hero h1 {
-    margin: 0 0 1.2rem;
-    color: var(--matcha-dark);
-    font-family: var(--font-heading);
-    font-size: clamp(2.4rem, 6vw, 4rem);
-    font-weight: 600;
-    line-height: 1.12;
-    letter-spacing: -0.035em;
-    text-wrap: balance;
-}
-
-.about-intro {
-    max-width: 480px;
-    margin: 0;
-    color: var(--text-muted);
-    font-size: 1rem;
-    line-height: 1.9;
-}
-
-.about-hero-accent {
-    display: flex;
-    min-height: 270px;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    padding: 1.5rem;
-    border: 1px solid rgba(255, 255, 255, 0.85);
-    border-radius: var(--radius-medium);
-    background:
-        radial-gradient(
-            circle at 50% 20%,
-            rgba(255, 255, 255, 0.75),
-            transparent 60%
-        ),
-        linear-gradient(145deg, var(--sage-mist), var(--sage-deep));
-    text-align: center;
-    box-shadow: 0 12px 32px rgba(36, 61, 45, 0.06);
-}
-
-.about-accent-label {
-    color: var(--matcha-dark);
-    font-size: 0.75rem;
-    font-weight: 750;
-    letter-spacing: 0.24em;
-}
-
-.about-accent-title {
-    margin: 0.4rem 0;
-    color: var(--matcha-dark);
-    font-family: var(--font-heading);
-    font-size: clamp(2.8rem, 6vw, 4.5rem);
-    font-style: italic;
-    line-height: 1.1;
-}
-
-.about-accent-subtitle {
-    margin-top: 0.6rem;
-    color: var(--text-muted);
-    font-size: 0.68rem;
+    margin: 0 0 1rem;
+    color: var(--about-gold);
+    font-size: 0.74rem;
     font-weight: 700;
-    letter-spacing: 0.12em;
+    letter-spacing: 0.2em;
+    line-height: 1.8;
+    text-transform: uppercase;
 }
-
-/* Shared section headings */
 
 .about-section-heading {
     max-width: 680px;
-    margin-bottom: 1.7rem;
+    margin-bottom: 2rem;
 }
 
 .about-section-heading h2,
 .about-ordering h2 {
     margin: 0;
-    color: var(--matcha-dark);
-    font-family: var(--font-heading);
-    font-size: clamp(1.8rem, 4vw, 2.5rem);
-    font-weight: 600;
-    line-height: 1.25;
-    letter-spacing: -0.02em;
+    color: var(--about-forest);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2rem, 4vw, 3.1rem);
+    font-weight: 400;
+    line-height: 1.2;
+    letter-spacing: -0.035em;
     text-wrap: balance;
 }
 
 .about-section-intro {
-    margin: 0.8rem 0 0;
-    color: var(--text-muted);
-    line-height: 1.8;
-}
-
-/* Our story */
-
-.about-story {
-    max-width: 790px;
-    margin: 0 auto;
-    padding: 5rem 1.5rem;
+    margin: 1rem 0 0;
+    color: var(--about-muted);
+    line-height: 1.9;
 }
 
 .about-story-text {
-    margin: 1rem 0 0;
-    color: var(--text-muted);
+    margin: 1.1rem 0 0;
+    color: var(--about-muted);
     font-size: 1rem;
     line-height: 2;
 }
 
-/* Services */
+/* Enchanted garden hero */
+
+.about-hero {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(260px, 0.9fr);
+    align-items: center;
+    gap: clamp(2rem, 5vw, 5rem);
+    min-height: 510px;
+    padding: clamp(2rem, 6vw, 5.5rem);
+    overflow: hidden;
+    border: 1px solid rgba(230, 213, 168, 0.45);
+    border-radius: 30px;
+    isolation: isolate;
+    background:
+        radial-gradient(
+            ellipse at 78% 12%,
+            rgba(230, 213, 168, 0.2),
+            transparent 35%
+        ),
+        radial-gradient(
+            ellipse at 15% 100%,
+            rgba(120, 149, 104, 0.24),
+            transparent 45%
+        ),
+        linear-gradient(135deg, #183B2B 0%, #244633 58%, #304832 100%);
+    box-shadow: 0 24px 70px rgba(24, 59, 43, 0.12);
+}
+
+.about-hero::before,
+.about-hero::after {
+    position: absolute;
+    z-index: -1;
+    content: "";
+    pointer-events: none;
+}
+
+.about-hero::before {
+    top: -110px;
+    right: -80px;
+    width: 340px;
+    height: 260px;
+    border: 1px solid rgba(230, 213, 168, 0.15);
+    border-radius: 50%;
+    background: rgba(255, 253, 248, 0.035);
+    box-shadow:
+        0 0 70px rgba(230, 213, 168, 0.08),
+        0 0 130px rgba(169, 190, 155, 0.08);
+}
+
+.about-hero::after {
+    right: 10%;
+    bottom: -110px;
+    width: 280px;
+    height: 220px;
+    border-radius: 50%;
+    background: rgba(169, 190, 155, 0.08);
+    filter: blur(30px);
+}
+
+.about-hero-content {
+    position: relative;
+    z-index: 2;
+    min-width: 0;
+}
+
+.about-hero .about-eyebrow {
+    color: var(--about-gold-light);
+}
+
+.about-hero h1 {
+    margin: 0 0 1.4rem;
+    color: var(--about-cream);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2.7rem, 5.5vw, 5rem);
+    font-weight: 400;
+    line-height: 1.08;
+    letter-spacing: -0.045em;
+    text-wrap: balance;
+}
+
+.about-intro {
+    max-width: 490px;
+    margin: 0;
+    color: rgba(248, 243, 232, 0.83);
+    font-size: 1.02rem;
+    line-height: 1.95;
+}
+
+/* CSS-built botanical garden */
+
+.about-hero-accent {
+    position: relative;
+    display: flex;
+    min-width: 0;
+    min-height: 340px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border: 1px solid rgba(230, 213, 168, 0.3);
+    border-radius: 48% 48% 34% 34% / 42% 42% 24% 24%;
+    background:
+        radial-gradient(
+            ellipse at 50% 35%,
+            rgba(255, 253, 248, 0.2),
+            transparent 48%
+        ),
+        radial-gradient(
+            ellipse at 50% 100%,
+            rgba(169, 190, 155, 0.3),
+            transparent 58%
+        ),
+        linear-gradient(155deg, #36563D, #183B2B);
+    box-shadow:
+        inset 0 0 45px rgba(255, 253, 248, 0.045),
+        0 20px 50px rgba(0, 0, 0, 0.12);
+    isolation: isolate;
+}
+
+.about-botanical-garden::before,
+.about-botanical-garden::after {
+    position: absolute;
+    z-index: -1;
+    content: "";
+    pointer-events: none;
+}
+
+.about-botanical-garden::before {
+    top: 10%;
+    left: 7%;
+    width: 110px;
+    height: 55px;
+    border-radius: 50%;
+    background: rgba(255, 253, 248, 0.2);
+    filter: blur(14px);
+    animation: about-cloud-drift 12s ease-in-out infinite alternate;
+}
+
+.about-botanical-garden::after {
+    right: 5%;
+    bottom: 17%;
+    width: 140px;
+    height: 75px;
+    border-radius: 50%;
+    background: rgba(198, 164, 90, 0.13);
+    filter: blur(22px);
+}
+
+.garden-glow {
+    position: absolute;
+    top: 18%;
+    left: 24%;
+    width: 52%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: rgba(230, 213, 168, 0.12);
+    filter: blur(25px);
+    animation: about-glow-breathe 6s ease-in-out infinite alternate;
+}
+
+.garden-botanical {
+    position: relative;
+    z-index: 2;
+    width: min(88%, 300px);
+    overflow: visible;
+    filter: drop-shadow(0 8px 15px rgba(0, 0, 0, 0.12));
+    transform-origin: 50% 90%;
+    animation: about-leaf-sway 7s ease-in-out infinite alternate;
+}
+
+.garden-sparkle {
+    position: absolute;
+    z-index: 3;
+    color: var(--about-gold-light);
+    text-shadow: 0 0 14px rgba(230, 213, 168, 0.4);
+    pointer-events: none;
+    animation: about-sparkle 3.5s ease-in-out infinite;
+}
+
+.sparkle-one {
+    top: 17%;
+    left: 20%;
+    font-size: 1.4rem;
+}
+
+.sparkle-two {
+    top: 30%;
+    right: 15%;
+    font-size: 1.8rem;
+    animation-delay: 1s;
+}
+
+.sparkle-three {
+    right: 24%;
+    bottom: 25%;
+    font-size: 1.1rem;
+    animation-delay: 1.8s;
+}
+
+.garden-caption {
+    position: relative;
+    z-index: 2;
+    margin-top: -0.4rem;
+    color: var(--about-cream);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 0.95rem;
+    font-style: italic;
+    letter-spacing: 0.035em;
+}
+
+/* Our story — cream editorial section */
+
+.about-story {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    align-items: start;
+    gap: 2rem 5rem;
+    padding: clamp(2.5rem, 6vw, 5rem) clamp(1rem, 4vw, 4rem);
+    border-bottom: 1px solid var(--about-border);
+    background:
+        radial-gradient(
+            ellipse at 0% 0%,
+            rgba(227, 235, 221, 0.6),
+            transparent 40%
+        ),
+        var(--about-cloud);
+}
+
+.about-story .about-section-heading {
+    margin-bottom: 0;
+}
+
+.about-story-text:first-of-type {
+    margin-top: 0;
+}
+
+/* Services — three boutique cards */
 
 .about-services {
-    padding: 3rem;
-    border: 1px solid var(--border);
-    border-radius: var(--radius-large);
+    padding: clamp(2rem, 5vw, 4rem);
+    border: 1px solid var(--about-border);
+    border-radius: 28px;
     background:
         radial-gradient(
             ellipse at 100% 0%,
-            rgba(220, 231, 210, 0.22),
-            transparent 45%
+            rgba(227, 235, 221, 0.72),
+            transparent 42%
         ),
-        var(--cloud);
-    box-shadow: 0 12px 32px rgba(36, 61, 45, 0.035);
+        var(--about-cream);
+    box-shadow: 0 16px 45px rgba(24, 59, 43, 0.045);
+}
+
+.about-services .about-section-heading {
+    margin-bottom: 2.5rem;
 }
 
 .about-service-list {
-    border-top: 1px solid var(--border);
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
 }
 
 .about-service {
-    display: grid;
-    grid-template-columns: 58px minmax(0, 1fr);
-    gap: 1.3rem;
-    padding: 1.7rem 0;
-    border-bottom: 1px solid var(--border);
+    position: relative;
+    min-width: 0;
+    padding: 1.7rem 1.35rem;
+    border: 1px solid var(--about-border);
+    border-radius: 18px;
+    background: rgba(255, 253, 248, 0.9);
+    box-shadow: 0 8px 25px rgba(24, 59, 43, 0.035);
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
 }
 
-.about-service:last-child {
-    padding-bottom: 0;
-    border-bottom: none;
+.about-service:hover {
+    transform: translateY(-6px);
+    border-color: var(--about-gold);
+    box-shadow: 0 16px 32px rgba(24, 59, 43, 0.09);
 }
 
 .about-service-number {
-    display: flex;
+    display: inline-grid;
     width: 44px;
     height: 44px;
-    align-items: center;
-    justify-content: center;
-    border: 1px solid var(--gold-light);
-    border-radius: var(--radius-small);
-    background: var(--sage-mist);
-    color: var(--matcha-dark);
-    font-size: 0.82rem;
-    font-weight: 750;
+    place-items: center;
+    margin-bottom: 1.5rem;
+    border: 1px solid var(--about-gold-light);
+    border-radius: 50%;
+    background: var(--about-sage);
+    color: var(--about-forest);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
 }
 
 .about-service h3 {
-    margin: 0 0 0.5rem;
-    color: var(--matcha-dark);
-    font-family: var(--font-heading);
-    font-size: 1.25rem;
-    font-weight: 600;
+    margin: 0 0 0.7rem;
+    color: var(--about-forest);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.35rem;
+    font-weight: 400;
+    line-height: 1.3;
 }
 
 .about-service p {
-    max-width: 650px;
     margin: 0;
-    color: var(--text-muted);
+    color: var(--about-muted);
+    font-size: 0.93rem;
     line-height: 1.85;
 }
 
-/* Ordering steps */
+/* Ordering — forest-green palace panel */
 
 .about-ordering {
     display: grid;
-    grid-template-columns: 0.8fr 1.2fr;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
     align-items: start;
-    gap: 2rem 3rem;
-    margin-top: 2rem;
-    padding: 3rem;
-    border: 1px solid var(--border);
-    border-radius: var(--radius-large);
+    gap: 2.5rem;
+    padding: clamp(2rem, 5vw, 4rem);
+    overflow: hidden;
+    border: 1px solid rgba(230, 213, 168, 0.42);
+    border-radius: 28px;
     background:
         radial-gradient(
             ellipse at 100% 0%,
-            rgba(230, 213, 168, 0.18),
-            transparent 45%
+            rgba(198, 164, 90, 0.16),
+            transparent 42%
         ),
-        var(--sage-mist);
+        linear-gradient(140deg, var(--about-forest), #244633);
+    box-shadow: 0 18px 48px rgba(24, 59, 43, 0.1);
 }
 
 .about-ordering .about-eyebrow {
-    margin-bottom: 0.7rem;
+    color: var(--about-gold-light);
+}
+
+.about-ordering h2 {
+    color: var(--about-cream);
 }
 
 .about-ordering-steps {
     display: grid;
-    gap: 1.2rem;
+    gap: 0;
     margin: 0;
     padding: 0;
     list-style: none;
@@ -240,87 +426,220 @@
 
 .about-ordering-steps li {
     display: grid;
-    grid-template-columns: 36px minmax(0, 1fr);
+    grid-template-columns: 42px minmax(0, 1fr);
     align-items: start;
-    gap: 0.8rem;
+    gap: 1rem;
+    padding: 1rem 0;
+    border-bottom: 1px solid rgba(230, 213, 168, 0.24);
+}
+
+.about-ordering-steps li:first-child {
+    padding-top: 0;
+}
+
+.about-ordering-steps li:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
 }
 
 .about-ordering-steps li > span {
-    color: var(--gold);
-    font-size: 0.8rem;
-    font-weight: 750;
-    line-height: 1.8;
+    display: grid;
+    width: 36px;
+    height: 36px;
+    place-items: center;
+    border: 1px solid rgba(230, 213, 168, 0.5);
+    border-radius: 50%;
+    color: var(--about-gold-light);
+    font-size: 0.78rem;
+    font-weight: 700;
 }
 
 .about-ordering-steps p {
     margin: 0;
-    color: var(--text);
-    line-height: 1.8;
+    color: rgba(248, 243, 232, 0.88);
+    line-height: 1.85;
 }
 
-/* Footer spacing */
+/* Footer — cloud palace farewell */
 
 .about-page + footer {
+    position: relative;
     margin-top: 0;
+    padding: 3.5rem 1.5rem;
+    overflow: hidden;
+    border-top: 1px solid rgba(230, 213, 168, 0.4);
+    background:
+        radial-gradient(
+            ellipse at 50% 0%,
+            rgba(169, 190, 155, 0.17),
+            transparent 55%
+        ),
+        var(--about-forest);
+    text-align: center;
+}
+
+.about-page + footer::before {
+    display: block;
+    margin-bottom: 0.6rem;
+    color: var(--about-gold-light);
+    content: "☁  ✧  ☁";
+    font-size: 1.15rem;
+    letter-spacing: 0.8em;
+}
+
+.about-page + footer p {
+    margin: 0;
+    color: rgba(248, 243, 232, 0.84);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1rem;
+    line-height: 1.9;
+}
+
+/* Motion */
+
+@keyframes about-cloud-drift {
+    from {
+        transform: translateX(-8px);
+    }
+
+    to {
+        transform: translateX(12px);
+    }
+}
+
+@keyframes about-glow-breathe {
+    from {
+        opacity: 0.45;
+        transform: scale(0.92);
+    }
+
+    to {
+        opacity: 0.9;
+        transform: scale(1.08);
+    }
+}
+
+@keyframes about-leaf-sway {
+    from {
+        transform: rotate(-2deg);
+    }
+
+    to {
+        transform: rotate(2deg);
+    }
+}
+
+@keyframes about-sparkle {
+    0%, 100% {
+        opacity: 0.55;
+        transform: scale(0.88);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.12);
+    }
 }
 
 /* Responsive layout */
 
-@media (max-width: 700px) {
-    .about-page {
-        padding: 1.25rem 1rem 3rem;
-    }
-
+@media (max-width: 800px) {
     .about-hero {
         grid-template-columns: minmax(0, 1fr);
-        gap: 2rem;
-        padding: 2.2rem 1.5rem;
-        border-radius: var(--radius-medium);
-    }
-
-    .about-hero h1 {
-        font-size: clamp(2.35rem, 10vw, 3.4rem);
+        gap: 2.5rem;
+        min-height: 0;
     }
 
     .about-hero-accent {
-        min-height: 180px;
-    }
-
-    .about-accent-title {
-        font-size: 3.2rem;
+        width: min(100%, 390px);
+        min-height: 310px;
+        justify-self: center;
     }
 
     .about-story {
-        padding: 3.5rem 0.5rem;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1.25rem;
     }
 
-    .about-services {
-        padding: 1.6rem;
-        border-radius: var(--radius-medium);
+    .about-service-list {
+        grid-template-columns: minmax(0, 1fr);
     }
 
     .about-service {
-        grid-template-columns: 42px minmax(0, 1fr);
-        gap: 0.9rem;
+        padding: 1.5rem;
     }
 
     .about-service-number {
-        width: 38px;
-        height: 38px;
+        margin-bottom: 1rem;
     }
 
     .about-ordering {
         grid-template-columns: minmax(0, 1fr);
-        gap: 1.6rem;
-        padding: 1.8rem;
-        border-radius: var(--radius-medium);
+        gap: 2rem;
     }
 }
 
-@media (prefers-reduced-motion: reduce) {
-    .about-hero,
-    .about-services,
+@media (max-width: 480px) {
+    .about-page {
+        padding: 1rem 0.85rem 3rem;
+    }
+
+    .about-page section {
+        margin-bottom: 1.6rem;
+    }
+
+    .about-hero {
+        gap: 2rem;
+        padding: 2.3rem 1.4rem;
+        border-radius: 22px;
+    }
+
+    .about-hero h1 {
+        font-size: clamp(2.4rem, 11vw, 3.5rem);
+    }
+
+    .about-intro {
+        font-size: 0.96rem;
+    }
+
+    .about-hero-accent {
+        min-height: 250px;
+    }
+
+    .about-story {
+        padding: 2.5rem 0.6rem;
+    }
+
+    .about-services {
+        padding: 1.4rem;
+        border-radius: 22px;
+    }
+
     .about-ordering {
-        scroll-behavior: auto;
+        padding: 1.6rem;
+        border-radius: 22px;
+    }
+
+    .about-page + footer {
+        padding: 2.8rem 1rem;
+    }
+}
+
+/* Accessibility: respect reduced-motion settings */
+
+@media (prefers-reduced-motion: reduce) {
+    .about-botanical-garden::before,
+    .garden-glow,
+    .garden-botanical,
+    .garden-sparkle {
+        animation: none;
+    }
+
+    .about-service {
+        transition: none;
+    }
+
+    .about-service:hover {
+        transform: none;
     }
 }
