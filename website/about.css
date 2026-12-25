@@ -133,7 +133,7 @@
     box-shadow:
         0 0 70px rgba(230, 213, 168, 0.08),
         0 0 130px rgba(169, 190, 155, 0.08);
-            backdrop-filter: blur(2px);
+    backdrop-filter: blur(2px);
 }
 
 .about-hero::after {
