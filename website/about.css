@@ -47,6 +47,19 @@
     margin-bottom: 2rem;
 }
 
+.about-services .about-section-heading h2::after {
+    display: block;
+    width: 76px;
+    height: 2px;
+    margin-top: 1.1rem;
+    background: linear-gradient(
+        90deg,
+        var(--about-gold),
+        var(--about-gold-light)
+    );
+    content: "";
+}
+
 .about-section-heading h2,
 .about-ordering h2 {
     margin: 0;
