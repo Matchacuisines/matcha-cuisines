@@ -75,5 +75,5 @@ credentials/
 
 Local database backups
 
-.db-
-.sqlite-
+*.db-*
+*.sqlite-*
