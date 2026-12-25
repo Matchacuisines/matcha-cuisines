@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -46,6 +45,8 @@
         </section>
 
         <!-- Matcha's Most Wanted -->
+
+        <!-- Matcha's Most Wanted Carousel -->
         <section id="most-wanted" class="most-wanted-section">
 
             <div class="most-wanted-heading">
@@ -56,65 +57,59 @@
                 <h2>Matcha’s Most Wanted</h2>
 
                 <p>
-                    Curious about what everyone is ordering?
-                    Discover the foods our customers love most this week!
+                    A little look at the foods everyone loves!
                 </p>
             </div>
 
-            <div class="most-wanted-grid">
+            <div class="most-wanted-carousel">
 
-                <article class="most-wanted-card">
-                    <span class="most-wanted-label">
-                        ♛ MOST ORDERED
-                    </span>
+                <button
+                    class="most-wanted-arrow"
+                    id="most-wanted-prev"
+                    type="button"
+                    aria-label="Previous foods"
+                >‹</button>
 
-                    <div class="most-wanted-icon" aria-hidden="true">🍰</div>
+                <div
+                    class="most-wanted-track"
+                    id="most-wanted-track"
+                    aria-label="Weekly popular foods"
+                >
 
-                    <h3>This Week’s #1</h3>
+                    <article class="most-wanted-card">
+                        <span class="most-wanted-label">♛ NO. 1</span>
+                        <div class="most-wanted-icon" aria-hidden="true">🍰</div>
+                        <h3>Weekly Favourite</h3>
+                        <p>Our most-ordered food this week.</p>
+                    </article>
 
-                    <p>
-                        Our most-ordered food of the week.
-                    </p>
-                </article>
+                    <article class="most-wanted-card">
+                        <span class="most-wanted-label">♡ NO. 2</span>
+                        <div class="most-wanted-icon" aria-hidden="true">🍓</div>
+                        <h3>Customer Favourite</h3>
+                        <p>A popular pick this week.</p>
+                    </article>
 
-                <article class="most-wanted-card">
-                    <span class="most-wanted-label">
-                        ♡ RUNNER-UP
-                    </span>
+                    <article class="most-wanted-card">
+                        <span class="most-wanted-label">✧ NO. 3</span>
+                        <div class="most-wanted-icon" aria-hidden="true">🍵</div>
+                        <h3>Trending Treat</h3>
+                        <p>Another favourite worth discovering.</p>
+                    </article>
 
-                    <div class="most-wanted-icon" aria-hidden="true">🍓</div>
+                </div>
 
-                    <h3>This Week’s #2</h3>
+                <button
+                    class="most-wanted-arrow"
+                    id="most-wanted-next"
+                    type="button"
+                    aria-label="Next foods"
+                >›</button>
 
-                    <p>
-                        Another customer favourite making the list.
-                    </p>
-                </article>
-
-                <article class="most-wanted-card">
-                    <span class="most-wanted-label">
-                        ✧ ALSO TRENDING
-                    </span>
-
-                    <div class="most-wanted-icon" aria-hidden="true">🍵</div>
-
-                    <h3>This Week’s #3</h3>
-
-                    <p>
-                        A popular pick earning its place this week.
-                    </p>
-                </article>
-
-            </div>
-
-            <div class="most-wanted-actions">
-                <a href="menu.html" class="button button-primary">
-                    Explore Our Menu
-                </a>
             </div>
 
             <p class="most-wanted-note">
-                ♡ Rankings are updated weekly using actual order records.
+                ♡ Weekly rankings based on actual orders.
             </p>
 
         </section>
