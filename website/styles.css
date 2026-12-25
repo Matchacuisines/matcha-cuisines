@@ -2,7 +2,6 @@
    Matcha Cuisine — Website Styles
    ======================================== */
 
-
 :root {
     /* Core brand colours */
     --matcha-dark: #243D2D;
@@ -38,6 +37,8 @@
 
 /* Reset */
 
+/* Reset and global styling */
+
 * {
     box-sizing: border-box;
 }
@@ -46,7 +47,6 @@ html {
     scroll-behavior: smooth;
     scroll-padding-top: 24px;
 }
-
 
 body {
     margin: 0;
@@ -69,6 +69,11 @@ body {
     -webkit-font-smoothing: antialiased;
 }
 
+::selection {
+    background: var(--matcha-light);
+    color: var(--matcha-dark);
+}
+
 img {
     display: block;
     max-width: 100%;
@@ -78,10 +83,11 @@ img {
 a {
     color: var(--matcha-dark);
     text-decoration: none;
+    transition: color 0.2s ease;
 }
 
 a:hover {
-    color: var(--matcha-green);
+    color: var(--gold);
 }
 
 button,
@@ -101,11 +107,9 @@ button {
 }
 
 :focus-visible {
-    outline: 3px solid var(--matcha-green);
-    outline-offset: 3px;
+    outline: 2px solid var(--gold);
+    outline-offset: 4px;
 }
-
-/* Main content */
 
 main {
     width: min(100% - 40px, var(--content-width));
