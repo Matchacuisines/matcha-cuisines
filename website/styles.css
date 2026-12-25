@@ -124,10 +124,6 @@ footer p {
 /* Responsive layout */
 
 @media (max-width: 600px) {
-    nav {
-        gap: 12px 18px;
-    }
-
     main {
         width: calc(100% - 32px);
         padding-block: 28px;
@@ -233,21 +229,6 @@ footer p {
 
 /* Mobile-friendly homepage improvements */
 @media (max-width: 600px) {
-  header > a {
-    font-size: 1.2rem;
-    overflow-wrap: anywhere;
-  }
-
-  nav {
-    width: 100%;
-    gap: 10px 16px;
-  }
-
-  nav a {
-    padding: 6px 0;
-    font-size: 0.95rem;
-  }
-
   main {
     width: calc(100% - 24px);
     padding-block: 20px;
@@ -302,10 +283,6 @@ footer p {
 
   .welcome-content h1 {
     font-size: 1.9rem;
-  }
-
-  nav {
-    gap: 8px 12px;
   }
 }
 
